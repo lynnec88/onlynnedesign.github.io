@@ -313,10 +313,10 @@
 
       // 1. 初始化 Lenis 物理阻尼丝滑滚动
       const lenis = new Lenis({
-        duration: 1.25,
+        duration: 0.75,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         smoothWheel: true,
-        wheelMultiplier: 0.95,
+        wheelMultiplier: 1.15,
       });
 
       function raf(time) {
