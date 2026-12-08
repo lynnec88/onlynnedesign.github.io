@@ -60,54 +60,62 @@
 
   <main class="flex flex-col md:flex-row px-6 gap-8 flex-1">
 
-  <!-- 左边内容 -->
-  <div class="flex flex-col justify-center flex-1 text-center md:text-left md:pl-24">
-    
-    <!-- 标题 -->
-    <h1 class="text-5xl md:text-[10vw] font-display mb-4 leading-none">
-      Hello,
-    </h1>
+    <!-- 左边内容 -->
+    <div class="flex flex-col justify-center flex-1 text-center md:text-left md:pl-24">
+      
+      <!-- 标题 -->
+      <h1 class="text-5xl md:text-[10vw] font-display mb-4 leading-none">
+        Hello,
+      </h1>
 
-    <!-- 打字效果 -->
-    <h2 class="text-2xl md:text-[5vw] font-display text-gray-700 dark:text-gray-300 leading-tight break-words">
-      <span id="typewriter" class="typing inline-block"></span>
-    </h2>
+      <!-- 打字效果 -->
+      <h2 class="text-2xl md:text-[5vw] font-display text-gray-700 dark:text-gray-300 leading-tight break-words">
+        <span id="typewriter" class="typing inline-block"></span>
+      </h2>
 
-    <!-- 按钮 -->
-    <div class="flex flex-col sm:flex-row gap-4 mt-8 justify-center md:justify-start">
-      <a href="projects.html"
-         class="px-6 py-3 border border-black text-white bg-black hover:bg-white hover:text-black 
-                dark:bg-white dark:text-black dark:border-white dark:hover:bg-black dark:hover:text-white 
-                transition font-semibold text-lg text-center">
-        See Projects
-      </a>
+      <!-- 按钮 -->
+      <div class="flex flex-col sm:flex-row gap-4 mt-8 justify-center md:justify-start">
+        <a href="projects.html"
+           class="px-6 py-3 border border-black text-white bg-black hover:bg-white hover:text-black 
+                  dark:bg-white dark:text-black dark:border-white dark:hover:bg-black dark:hover:text-white 
+                  transition font-semibold text-lg text-center">
+          See Projects
+        </a>
 
-      <a href="about.html"
-         class="px-6 py-3 border border-black text-white bg-black hover:bg-white hover:text-black 
-                dark:bg-white dark:text-black dark:border-white dark:hover:bg-black dark:hover:text-white 
-                transition font-semibold text-lg text-center">
-        About Me
-      </a>
+        <a href="about.html"
+           class="px-6 py-3 border border-black text-white bg-black hover:bg-white hover:text-black 
+                  dark:bg-white dark:text-black dark:border-white dark:hover:bg-black dark:hover:text-white 
+                  transition font-semibold text-lg text-center">
+          About Me
+        </a>
+      </div>
+
     </div>
 
-  </div>
+    <!-- 右边头像 -->
+    <div class="w-full md:w-[40%] flex items-center justify-center">
+      <img src="image/black white avatar.png"
+           alt="Avatar"
+           class="w-56 md:w-full h-auto object-cover rounded-xl" />
+    </div>
 
-  <!-- 右边头像 -->
-  <div class="w-full md:w-[40%] flex items-center justify-center">
-    <img src="image/black white avatar.png"
-         alt="Avatar"
-         class="w-56 md:w-full h-auto object-cover rounded-xl" />
-  </div>
-
-</main>
+  </main>
   
   
   <!-- Footer -->
   <footer class="text-center text-xs py-6 border-t border-gray-300 dark:border-gray-700">
-    <p>© 2025 | Coded by Lynne.</p>
-    <div class="flex justify-center gap-4 mt-2 text-3xl">
-      <a href="https://www.linkedin.com/in/linglinchen/" class="hover:text-gray-400"><i class="ri-linkedin-box-fill"></i></a>
-      <a href="https://github.com/lynnec88" class="hover:text-gray-400"><i class="ri-github-fill"></i></a>
+    <p>© 2025-2027 | Coded by Lynne.</p>
+    <!-- LinkedIn + GitHub + Onlynne Design Logo 同行垂直居中 -->
+    <div class="flex justify-center items-center gap-4 mt-2 text-3xl">
+      <a href="https://www.linkedin.com/in/linglinchen/" target="_blank" rel="noopener" aria-label="LinkedIn" class="hover:opacity-60 transition">
+        <i class="ri-linkedin-box-fill"></i>
+      </a>
+      <a href="https://github.com/lynnec88" target="_blank" rel="noopener" aria-label="GitHub" class="hover:opacity-60 transition">
+        <i class="ri-github-fill"></i>
+      </a>
+      <a href="https://onlynnedesign.com/" target="_blank" rel="noopener" title="Onlynne Design" class="inline-flex items-center hover:opacity-60 transition">
+        <img src="../images/logo.svg" alt="Onlynne Design Logo" class="h-10 w-auto dark:invert" />
+      </a>
     </div>
   </footer>
 
